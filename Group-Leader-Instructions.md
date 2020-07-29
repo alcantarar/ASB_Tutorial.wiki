@@ -11,13 +11,17 @@ To create a new repository in your Github account, click the button in the very 
 
 ![](https://raw.githubusercontent.com/alcantarar/ASB_Tutorial/master/media/new_repo.png)
 
-Title this 'ASB_Tutorial_Example', and make sure the repository is public. 
+
+Title this 'ASB_Tutorial', and make sure the repository is public. Do not add a README, .gitignore file, or LICENSE. 
 Additional help may be found [here](https://docs.github.com/en/enterprise/2.13/user/articles/creating-a-new-repository).
 
 ### 3. Add the files to the repository.
-Now navigate to this new repository in your account and add the files. Near the Code button used before, there will be an add file button. Select this, and add the folder from before. 
+To add files to your new repository, select "Upload an existing file":
 
-![](https://raw.githubusercontent.com/alcantarar/ASB_Tutorial/master/media/add_file.png)
+![](https://raw.githubusercontent.com/alcantarar/ASB_Tutorial/master/media/new_repo_upload_files.png)
+
+Then open up the `ASB_Tutorial-master` folder you downloaded, select **all the files** and drag them to the page to add them to your repository. 
+Once the files upload, scroll to the bottom of the page and select the green "Commit changes" button. Processing the files may take a few minutes. 
 
 ### 4. Add collaborators to the project.
 Last, add your group members to the project. As the leader, across the top you'll have an extra button called "Settings". Click this, then Manage Access, then add collaborators. You can then add your group members by Github account, email, or name.
