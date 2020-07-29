@@ -1,5 +1,5 @@
 # Creating the Git Repository for your group.
-This section should cover how the group leader will download the repository, create their own version of it, and then invite their group members (collaborators) to the project. Only one person per group needs to do this.
+This section covers how the group leader will acquire their own version of the repository (project files for the ASB Tutorial) and then invite their group members (collaborators) to the project. Only one person per group needs to do this.
 
 ### 1. Fork Repository
 A fork is a copy of a repository. Forking allows you to have a copy associated with your account and make changes freely without affecting the original repository. It's actually a neat way to collaborate on open-source projects that you don't own and you can find more information about forking a repository [here](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo)
